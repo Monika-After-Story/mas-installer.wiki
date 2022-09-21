@@ -1,6 +1,6 @@
 ## Windows
 
-* Windows 10
+* Windows 7+ (64 bit)
 
 ## Linux
 
