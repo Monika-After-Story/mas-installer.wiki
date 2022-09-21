@@ -5,6 +5,7 @@
 ## Linux
 
 * `glibc >= 2.29`
+* `libssl`
 
 ## Mac
 
