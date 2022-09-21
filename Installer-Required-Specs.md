@@ -8,4 +8,4 @@
 
 ## Mac
 
-something
+* MacOS 10+
